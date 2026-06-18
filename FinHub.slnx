@@ -1,0 +1,6 @@
+<Solution>
+  <Project Path="FinHub.API/FinHub.API.csproj" />
+  <Project Path="FinHub.Application/FinHub.Application.csproj" />
+  <Project Path="FinHub.Domain/FinHub.Domain.csproj" />
+  <Project Path="FinHub.Persistence/FinHub.Persistence.csproj" />
+</Solution>
